@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+
+<HBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controllers.MenuController"
+      styleClass="root-container"
+      prefWidth="1000" prefHeight="620">
+
+
+    <VBox styleClass="sidebar" prefWidth="200" spacing="0">
+
+
+        <HBox styleClass="logo-box" alignment="CENTER">
+            <ImageView fitWidth="150" fitHeight="70" preserveRatio="true">
+                <image>
+                    <Image url="@../images/modeloCalcV2.png"/>
+                </image>
+            </ImageView>
+        </HBox>
+
+
+        <VBox styleClass="nav" spacing="2" VBox.vgrow="ALWAYS">
+            <Button fx:id="btnMaterias" text="  Matérias" styleClass="nav-button" onAction="#mostrarMaterias" maxWidth="Infinity"/>
+            <Button fx:id="btnNotas" text="  Notas" styleClass="nav-button" onAction="#mostrarNotas" maxWidth="Infinity"/>
+            <Button fx:id="btnSimulador" text="  Simulador" styleClass="nav-button" onAction="#mostrarSimulador" maxWidth="Infinity"/>
+            <Button fx:id="btnRecuperacao" text="  Recuperação" styleClass="nav-button" onAction="#mostrarRecuperacao" maxWidth="Infinity"/>
+        </VBox>
+
+
+        <VBox styleClass="rodape-sidebar">
+            <Label text="Calc-V2.0" styleClass="rodape-nome"/>
+            <Label text="beta" styleClass="rodape-versao"/>
+        </VBox>
+
+    </VBox>
+
+    <VBox fx:id="painelCentral" styleClass="painel" prefWidth="360" VBox.vgrow="ALWAYS"/>
+
+
+    <VBox fx:id="painelDireito" styleClass="painel-direito" HBox.hgrow="ALWAYS"/>
+
+</HBox>
